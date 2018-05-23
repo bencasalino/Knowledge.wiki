@@ -1,8 +1,6 @@
 #### Table of Contents 
 
-###### :large_blue_diamond: Web Markup & Layout/Styling
-
-[HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | 
+###### :large_blue_diamond: Web Markup & Layout/Styling [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | 
 [Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
 *** 
@@ -24,10 +22,7 @@
 
 *** 
 
-######  :beginner: DOM/API | Databases/SQL
-
-[DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express)
-| [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
+######  :beginner: DOM/API | Databases/SQL [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express) | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 
  [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
