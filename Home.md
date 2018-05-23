@@ -4,15 +4,18 @@ Web Markup & Layout/Styling
 
 [Flexbox](https://github.com/bencasalino/Knowledge/wiki/css) | [Grid](https://github.com/bencasalino/Knowledge/wiki/css) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
+*** 
+
 JavaScript
-- [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
+
+ [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
 | [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/html)
 
 Front End Frameworks
 
-[MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/css) |  [React](https://github.com/bencasalino/Knowledge/wiki/css)
+[MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
 DOM/API
 
