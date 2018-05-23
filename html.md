@@ -19,9 +19,13 @@
 
 ctx.fillRect (
 0, ← x coordinate start
+
 0, ← y coordinate start
+
 0, ← how far to fill/stretch horizontally/x
+
 0, ← how far to fill/stretch vertically/y
+
 )
 
 ```
