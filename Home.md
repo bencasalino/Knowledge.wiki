@@ -3,16 +3,16 @@
 ###### :large_blue_diamond: Web Markup & Layout/Styling
 
 [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/sass) | 
-[Flexbox](https://github.com/bencasalino/Knowledge/wiki/css) | [Grid](https://github.com/bencasalino/Knowledge/wiki/css) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
+[Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
 *** 
 
 ###### :large_blue_diamond: JavaScript
 
- [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
-| [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
-| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
-| [ES6](https://github.com/bencasalino/Knowledge/wiki/html)
+ [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1)
+| [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
+| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/js3)
+| [ES6](https://github.com/bencasalino/Knowledge/wiki/es6)
 
 ###### :large_blue_diamond: Front End Frameworks
 
@@ -42,7 +42,7 @@
  [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
 ###### Git/Version Control
- [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/hosting)
+ [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/git)
 | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
