@@ -32,7 +32,7 @@
 
 ###### :vertical_traffic_light: Testing/TDD
 
- [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
+ [TDD/Cypress](https://github.com/bencasalino/Knowledge/wiki/tdd-cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
 ###### :rocket: Hosting/Deployment
  [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
