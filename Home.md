@@ -9,9 +9,7 @@
 
 ###### :large_orange_diamond: JavaScript
 
- [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1)
-
-Variables,Operators,Statements,Expressions, Functions
+ [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables,Operators,Statements,Expressions, Functions
 
 
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
