@@ -14,8 +14,6 @@
 
  [General & Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables, Operators/Math, Statements/Expressions & Functions
 
- ***
-
  [Objects & Arrays](https://github.com/bencasalino/Knowledge/wiki/js2) - Arrays, Objects, Loops & Conditionals
 
  [Control Flow](https://github.com/bencasalino/Knowledge/wiki/control-flow) - Scope, Async, Hoisting/Closures 
