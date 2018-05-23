@@ -8,6 +8,7 @@
 ***
 
 HTML Canvas: established a section for creating shapes and free-form polygons on a designated area. Used to draw web graphics on a page.
+
 canvas tag: used to capture canvas size via an “ID” and then selected through the DOM.
 canvas.getContext("2d") ← used to initialize the canvas for 2d or 3d polygons
 ctx: context used to select/create polygons
