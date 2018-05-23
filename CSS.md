@@ -49,4 +49,32 @@ If the viewport was instead 800px width and 1440px tall, we’d get the exact op
 # Miscellaneous CSS
 bem, vertical alignment, block vs inline, box shadow props, bootstrap/found/materilize?, common selector tags and how specificity works 
 
+# BEM 
+BEM (Block Element Module): CSS Naming Convention
+```
+Example syntax:  block--element__module
+```
+```
+// Block
+.scenery {
+//Elements
+  &__sky {
+    fill: screen;
+}
+  // Modifiers
+  &--dusk {
+    background: dusk;
+    .sky__clouds {
+      type: distant;
+    }
+  }
+}
 
+```
+
+Disadvantages to BEM: 
+
+-	Classname selection became a tedious task
+-	Markup became bloated with all those long class names
+-	You needed to explicitly extend every ui component whenever you wanted to reuse
+-	Markup became unnecessarily semantic
