@@ -44,15 +44,12 @@
 
 ***
 
-###### :wrench: Reference/Tools
- [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
+###### :wrench: Reference/Tools [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
 |  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
-###### :construction: Debugging/Error Handling/Dev Tools 
- [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
+###### :construction: Debugging/Error Handling/Dev Tools [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
 *** 
 
-###### :books: Learning
- [GraphQL](https://github.com/bencasalino/Knowledge/wiki/graphql) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | [P5js](https://github.com/bencasalino/Knowledge/wiki/p5js) | [PostCSS/CSSinJs](https://github.com/bencasalino/Knowledge/wiki/postcss)  
+###### :books: Learning [GraphQL](https://github.com/bencasalino/Knowledge/wiki/graphql) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | [P5js](https://github.com/bencasalino/Knowledge/wiki/p5js) | [PostCSS/CSSinJs](https://github.com/bencasalino/Knowledge/wiki/postcss)  
 
