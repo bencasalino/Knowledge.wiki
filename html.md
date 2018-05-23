@@ -1,5 +1,5 @@
 # Handlebars/Templating
-**Handlebars** Templating language for server side. Renders into HTML and sends to the browser. 
+**Handlebars** Is a server side templating language that renders into HTML and then sends to the browser. 
 
 Define the difference between {{ }} vs {{{ }}}
 
