@@ -20,7 +20,7 @@
 
  ###### [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) -  ES6, Babel & TypeScript
 
-######  :small_orange_diamond: Front End Frameworks [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
+######  :small_orange_diamond: Front End Frameworks [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | :green_book: [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  :blue_book: [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
 ***
 
