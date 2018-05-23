@@ -9,7 +9,7 @@ Quick Reference Links:
 [Negative Margins ](https://www.smashingmagazine.com/2009/07/the-definitive-guide-to-using-negative-margins/ )
 [CSS Tricks Almanac](https://css-tricks.com/almanac/ )
 
-
+ *** 
 
 # Viewport
 - **vh**
@@ -18,42 +18,60 @@ Quick Reference Links:
 - **vmax**
 
 **Percentage vs Viewport Units**
-Viewport units are always a percentage of the total size of the viewport, while a percentage value applied on an element is a percentage of the element’s parent, not necessarily the whole viewport.
+> Viewport units are always a percentage of the total size of the viewport, while a percentage value applied on an element is a percentage of the element’s parent, not necessarily the whole viewport.
 
-For example, that our viewport is 1440px wide and 800px tall, if we set element to have a width of 50vmin, it’ll be 50% of the height (400px), and if instead we set the element to have a width of 50vmax, it’ll be 50% of the width (720px). 
+>For example, that our viewport is 1440px wide and 800px tall, if we set element to have a width of 50vmin, it’ll be 50% of the height (400px), and if instead we set the element to have a width of 50vmax, it’ll be 50% of the width (720px).  If the viewport was instead 800px width and 1440px tall, we’d get the exact opposite result.
 
-If the viewport was instead 800px width and 1440px tall, we’d get the exact opposite result.
+ *** 
 
-**Autoprefixer** This will use the data based on current browser popularity and property support to apply prefixes for you. (example: moz and web-kit) 
+**Autoprefixer** 
+> This will use the data based on current browser popularity and property support to apply prefixes for you. (example: moz and web-kit) 
 
-**CSS calc()** - allows functions on specific CSS properties. Used commonly for positioning an object with a margin or to auto size form fields to fit a container.
+ *** 
+
+**CSS calc()** 
+> allows functions on specific CSS properties. Used commonly for positioning an object with a margin or to auto size form fields to fit a container.
+
 ```
     width : calc(100% - 80px); (property is width, expression is the subtraction)
 ```
+
+ *** 
+
+
 # Pseudo Selectors 
 
-**Pseudo selectors** Defines a special state of the element.
+>Defines a special state of the element.
 
-**::before & ::after**  applies to all tags/elements before and/or after. Will insert content “after” every p tag for example.
+**::before & ::after** 
+> applies to all tags/elements before and/or after. Will insert content “after” every p tag for example.
 
-**Single pseudo selector:** focus, required, target, nth-child, in/valid
+**Single pseudo selector:** 
+>focus, required, target, nth-child, in/valid
 
-**Link pseudo selectors:** link, visited, hover & active.
+**Link pseudo selectors:** 
+>link, visited, hover & active.
 
-**a:hover MUST** come after a:link and a:visited
+**a:hover** 
+> MUST come after a:link and a:visited
 
-**a:active MUST** come after a:hover
+**a:active** 
+> MUST come after a:hover
+ 
+***
 
-# Media Queries 
+# Miscellaneous CSS (Will Update Later) 
+vertical alignment, block vs inline, box shadow props, bootstrap/found/materilize?, common selector tags and how specificity works 
 
-# Miscellaneous CSS
-bem, vertical alignment, block vs inline, box shadow props, bootstrap/found/materilize?, common selector tags and how specificity works 
+***
 
 # BEM 
-BEM (Block Element Module): CSS Naming Convention
-```
-Example syntax:  block--element__module
-```
+
+> BEM (Block Element Module)CSS Naming Convention
+
+
+> Example syntax:  *block--element__module*
+
 ```
 // Block
 .scenery {
@@ -72,21 +90,23 @@ Example syntax:  block--element__module
 
 ```
 
-Disadvantages to BEM: 
+###### Note: Disadvantages to BEM: 
 
 -	Classname selection became a tedious task
 -	Markup became bloated with all those long class names
 -	You needed to explicitly extend every ui component whenever you wanted to reuse
 -	Markup became unnecessarily semantic
 
+ *** 
 
-Display Inline vs Block Elements: 
+# Display Inline vs Block Elements: 
 block: Will force a line break after a block element (ex: p, form, section, div, main, head, ul, nav)
 inline: Can NOT have width and height set. Respects left/right padding/margin but NOT top/bottom (ex: a, button, span, img, br & form fields)
 inline-block: Allows other elements to sit left/right. Respects top/bottom margin padding AND height/width
 
+*** 
 
-Media Queries/Responsive Design: 
+# Media Queries/Responsive Design: 
 CSS Media Queries: the @media rule is used to define different style rules for different media types/devices. Media queries look at the capability of the device, and can be used to check:
 -width and height of the viewport
 -width and height of the device
@@ -98,12 +118,15 @@ Sample media query:
 }
 
 
-
+ *** 
 normalize vs reset 
 
+*** 
 box sizing 
-
+ ** 
 clearfix 
+  
+ *** 
 
 CSS Variables
 Declaration(at top) -  
@@ -113,32 +136,59 @@ root: {
 }
 Invoking - color: var(--yellow);
 
+ ***
 Box Shadow Properties: 
+and clocksie order 
 
-CSS Specificity 
-1 inline 
-2 id 
-3 class
-4 tag 
-!important tag will override 
+*** 
+
+# CSS Specificity 
+
+> 1 inline 
+> 2 id 
+> 3 class
+> 4 tag 
+> !important, tag will override 
+
 
 If its a points in a tie the lowest will win (cascading) 
-Css engines read specificity from RIGHT TO LEFT 
+Css engines read specificity from **RIGHT TO LEFT**.
 
+*** 
 
-Static - default
-Sticky - stuck when scrolling 
-Absolute - breaks flow needs the parent to be “relative” - gives you x y cordinates “positon this absolute...relative to the parentd container” 
-Relative  - reference for absolute positioning
-Fixed -  breaks flow things can do under
+# Positioning 
 
-Vertical Align (via flexbox): centers the cross and main axis of the items in the container.
+Static 
+>  default
+
+Sticky 
+> stuck when scrolling 
+
+Absolute 
+>  breaks flow needs the parent to be “relative” 
+>  gives you x y coordinates “position this absolute...relative to the parent container” 
+
+Relative  
+> reference for absolute positioning
+
+Fixed 
+>  breaks flow of things, can go under
+
+*** 
+
+# Vertical Align (via Flexbox)
+>  centers the cross and main axis of the items in the container.
+
+```
 .container {
     display: flex;
     justify-content: center; (aligns on the main axis)
     align-items/content: center;  (aligns on the cross axis)
 }
-place-items: center center; ← will do justify content and align items in a single CSS Property
+```
+
+> place-items: center center; 
+> Note: will do justify content and align items in a single CSS Property
 
 
 
