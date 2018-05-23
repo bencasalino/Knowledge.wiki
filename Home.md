@@ -1,12 +1,12 @@
 ###### 
 :large_blue_diamond: Web Markup & Layout/Styling
 
-[HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/sass) --- ---
+[HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/sass) -- --- - - - - - - 
 [Flexbox](https://github.com/bencasalino/Knowledge/wiki/css) | [Grid](https://github.com/bencasalino/Knowledge/wiki/css) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
 *** 
 
-###### JavaScript
+###### ==JavaScript==
 
  [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
