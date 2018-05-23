@@ -60,11 +60,6 @@ Quick Reference Links:
  
 ***
 
-# Miscellaneous CSS (Will Update Later) 
-vertical alignment, block vs inline, box shadow props, bootstrap/found/materilize?, common selector tags and how specificity works 
-
-***
-
 # BEM 
 
 > BEM (Block Element Module)CSS Naming Convention
@@ -135,17 +130,6 @@ Sample media query:
 
  *** 
 
-Normalize vs Reset
-
-*** 
-
-Box-Sizing Fix & Box Model 
-
- *** 
-
-Clearfix 
-  
- *** 
 
 # CSS Variables
 
@@ -221,6 +205,28 @@ Fixed
 > place-items: center center; 
 
 > Note: will do justify content and align items in a single CSS Property
+
+*** 
+
+Normalize vs Reset
+
+*** 
+
+Box-Sizing Fix & Box Model 
+
+ *** 
+
+Clearfix 
+  
+ *** 
+
+Vertical Aligment 
+  
+ *** 
+
+# CSS Frameworks
+
+> Bootstrap, Foundation, Materialize, Bourbon.io, Bumla, Semantic UI (will update) 
 
 
 
