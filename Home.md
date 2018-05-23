@@ -14,7 +14,7 @@
 | [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/js3)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/es6)
 
-###### :large_blue_diamond: Front End Frameworks (VueX/Redux/Styled Components) 
+###### Front End Frameworks (VueX/Redux/Styled Components) 
 
 [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
