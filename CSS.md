@@ -32,6 +32,18 @@ If the viewport was instead 800px width and 1440px tall, we’d get the exact op
 ```
 # Pseudo Selectors 
 
+**Pseudo selectors** Defines a special state of the element.
+
+**::before & ::after**  applies to all tags/elements before and/or after. Will insert content “after” every p tag for example.
+
+**Single pseudo selector:** focus, required, target, nth-child, in/valid
+
+**Link pseudo selectors:** link, visited, hover & active.
+
+**a:hover MUST** come after a:link and a:visited
+
+**a:active MUST** come after a:hover
+
 # Media Queries 
 
 # Miscellaneous CSS
