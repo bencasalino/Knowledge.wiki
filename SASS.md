@@ -26,11 +26,11 @@ Mixins:
 
 Nesting:
 ```
-  nav {
+nav {
       ul {
            // some code 
           }
-      }
+    }
 ``` 
 
 Partials:
