@@ -34,15 +34,11 @@
 
 ***
 
-###### :vertical_traffic_light: Testing/TDD
+###### :vertical_traffic_light: Testing/TDD [TDD/Cypress](https://github.com/bencasalino/Knowledge/wiki/tdd-cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/mocha-chai-assert)
 
- [TDD/Cypress](https://github.com/bencasalino/Knowledge/wiki/tdd-cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/mocha-chai-assert)
+###### :rocket: Hosting/Deployment [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
-###### :rocket: Hosting/Deployment
- [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
-
-###### :recycle: Git/Version Control
- [Git/Github](https://github.com/bencasalino/Knowledge/wiki/git) | [CLI](https://github.com/bencasalino/Knowledge/wiki/cli)
+###### :recycle: Git/Version Control [Git/Github](https://github.com/bencasalino/Knowledge/wiki/git) | [CLI](https://github.com/bencasalino/Knowledge/wiki/cli)
 | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
