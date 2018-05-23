@@ -3,7 +3,7 @@
 
 # Canvas/HTML5
 
-**HTML Canvas:** <-- established a section for creating shapes and free-form polygons on a designated area. Used to draw web graphics on a page.
+**HTML Canvas:** ← established a section for creating shapes and free-form polygons on a designated area. Used to draw web graphics on a page.
 
 **canvas tag:** used to capture canvas size via an “ID” and then selected through the DOM.
 
@@ -12,6 +12,8 @@
 **ctx:** context used to select/create polygons
 
 **ctx.fillStyle = “#ffffff”;** ← what hex color the rectangle will be.
+
+How to fill a rectangle:
 ```
 ctx.fillRect (
 0, ← x coordinate start
