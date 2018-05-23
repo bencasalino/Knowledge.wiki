@@ -34,3 +34,6 @@ ctx.fillRect (
    ctx.fillRect(0, 0, 600, 120);
  </script>
 ```
+# Miscellaneous HTML Notes
+
+test
