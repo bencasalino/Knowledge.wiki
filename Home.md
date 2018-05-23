@@ -11,12 +11,9 @@ JavaScript
 Front End Frameworks 
 - [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/css) |  [React](https://github.com/bencasalino/Knowledge/wiki/css)
 
-DOM-EVENTS/API/EXPRESS/JSON/ROUTING/QUERIES
-- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom)
-- [JSON](https://github.com/bencasalino/Knowledge/wiki/josn)
-- [API](https://github.com/bencasalino/Knowledge/wiki/api)
-- [EXPRESS](https://github.com/bencasalino/Knowledge/wiki/josn)
-- [NODE/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
+DOM/API
+- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [EXPRESS](https://github.com/bencasalino/Knowledge/wiki/josn)
+| [NODE/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 Databases/SQL
 - [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
@@ -36,7 +33,7 @@ Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
 - [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) 
 - [Data Visualization](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
 
-Hosting/Deployment/DNS
+Hosting/Deployment
 - [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
 Git/Version Control/CLI
