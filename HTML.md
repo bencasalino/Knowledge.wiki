@@ -46,8 +46,9 @@ ctx.fillRect (
    ctx.fillRect(0, 0, 600, 120);
  </script>
 ```
-# Miscellaneous HTML Notes
+# Miscellaneous Section Notes
 [Markdown Cheat Sheet](https://beegit.com/markdown-cheat-sheet)
+
 [Markdown Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 [Markdown Emoji Reference Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
