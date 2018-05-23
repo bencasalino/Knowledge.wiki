@@ -38,14 +38,12 @@
 
 ###### :rocket: Hosting/Deployment [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
-###### :recycle: Git/Version Control [Git/Github](https://github.com/bencasalino/Knowledge/wiki/git) | [CLI](https://github.com/bencasalino/Knowledge/wiki/cli)
-| [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
+###### :recycle: Git/Version Control [Git/Github](https://github.com/bencasalino/Knowledge/wiki/git) | [CLI](https://github.com/bencasalino/Knowledge/wiki/cli) | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
 ***
 
-###### :wrench: Reference/Tools [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
-|  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
+###### :wrench: Reference/Tools [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) |  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
 ###### :construction: Debugging/Error Handling/Dev Tools [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
