@@ -1,7 +1,6 @@
 #### Table of Contents 
 
-###### :large_blue_diamond: Web Markup & Layout/Styling [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | 
-[Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
+###### :large_blue_diamond: Web Markup & Layout/Styling [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | [Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
 *** 
 
@@ -16,9 +15,7 @@
 
  [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) ES6, Babel & TypeScript
 
-###### Front End Frameworks (VueX/Redux/Styled Components) 
-
-[MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
+###### Front End Frameworks [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue (https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
 *** 
 
