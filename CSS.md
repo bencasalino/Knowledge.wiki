@@ -47,5 +47,6 @@ If the viewport was instead 800px width and 1440px tall, we’d get the exact op
 # Media Queries 
 
 # Miscellaneous CSS
-bem, vertical alignment, block vs inline, box shadow props, bootstrap/found/materilize? 
+bem, vertical alignment, block vs inline, box shadow props, bootstrap/found/materilize?, common selector tags and how specificity works 
+
 
