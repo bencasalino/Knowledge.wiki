@@ -22,9 +22,9 @@
 
 *** 
 
-######  :beginner: DOM/API | Databases/SQL [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express) | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
+######  :beginner: DOM/API [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express) | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
-
+######  :file_cabinet: Databases/SQL
  [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
 
 ***
