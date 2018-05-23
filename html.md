@@ -1,11 +1,7 @@
 # Handlebars/Templating
 
-***
-
 
 # Canvas/HTML5
-
-***
 
 **HTML Canvas:** established a section for creating shapes and free-form polygons on a designated area. Used to draw web graphics on a page.
 
