@@ -4,10 +4,15 @@
 
 *** 
 
+######  :beginner: DOM/API [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express) | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
+
+######  :file_cabinet: Databases/SQL [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
+
 ###### :large_orange_diamond: JavaScript
 
  [General & Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables, Operators/Math, Statements/Expressions & Functions
 
+ ***
 
  [Objects & Arrays](https://github.com/bencasalino/Knowledge/wiki/js2) - Arrays, Objects, Loops & Conditionals
 
@@ -16,13 +21,6 @@
  [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) ES6, Babel & TypeScript
 
 ###### Front End Frameworks [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
-
-*** 
-
-######  :beginner: DOM/API [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express) | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
-
-######  :file_cabinet: Databases/SQL
- [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
 
 ***
 
