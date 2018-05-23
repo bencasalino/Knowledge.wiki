@@ -15,12 +15,18 @@ Front End Frameworks
 - [Vue](https://github.com/bencasalino/Knowledge/wiki/css)
 - [React](https://github.com/bencasalino/Knowledge/wiki/css)
 
+DOM/API/EXPRESS/JOSN
+- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom)
+- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom)
+
+
 Debugging/Error Handling/Dev Tools 
 - [debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
-Reference/Tools/Definitions/Snippets/Boilerplate
-- [reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
-- [Decoupled Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
+Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
+- [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
+- [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
+- [TDD/BDD/OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
 
 
