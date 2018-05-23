@@ -36,3 +36,6 @@ HTTP: Hypertext Transfer Protocol: HTTP is the underlying protocol used by the W
 For example, when you enter a URL in your browser, this actually sends an HTTP command to the Web server directing it to fetch and transmit the requested Web page. The other main standard that controls how the World Wide Web works is HTML, which covers how Web pages are formatted and displayed.
 
 HTTPS - Hypertext Transfer Protocol (Secure):  The 'S' stands for 'Secure'. It means all communications between your browser and the website are encrypted.
+
+#GraphQL
+GraphQL is all about data communication. You have a client and a server and both of them need to talk with each other. The client needs to tell the server what data it needs, and the server needs to fulfill this client’s data requirement with actual data. GraphQL steps into the middle of this communication.
