@@ -1,4 +1,5 @@
-Web Markup & Layout/Styling --> 
+Web Markup & Layout/Styling
+
 [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/css)
 - [Flexbox](https://github.com/bencasalino/Knowledge/wiki/css) | [Grid](https://github.com/bencasalino/Knowledge/wiki/css) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
@@ -8,11 +9,13 @@ JavaScript
 | [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/html)
 
-Front End Frameworks 
-- [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/css) |  [React](https://github.com/bencasalino/Knowledge/wiki/css)
+Front End Frameworks
+
+[MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/css) |  [React](https://github.com/bencasalino/Knowledge/wiki/css)
 
 DOM/API
-- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/josn)
+
+[DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/josn)
 | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 Databases/SQL
