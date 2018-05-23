@@ -8,7 +8,9 @@ Web Markup & Layout/Styling/CSS
 
 JavaScript
 - [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
-- [Functions](https://github.com/bencasalino/Knowledge/wiki/html)
+- [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
+- [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
+- [Higher Order Functions/ES6](https://github.com/bencasalino/Knowledge/wiki/html)
 
 Front End Frameworks 
 - [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc)
@@ -21,6 +23,15 @@ DOM-EVENTS/API/EXPRESS/JSON/ROUTING/QUERIES
 - [API](https://github.com/bencasalino/Knowledge/wiki/api)
 - [EXPRESS](https://github.com/bencasalino/Knowledge/wiki/josn)
 
+Databases/SQL
+- [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL)
+- [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
+
+
+Testing
+- [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress)
+- [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
+
 
 Debugging/Error Handling/Dev Tools 
 - [debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
@@ -29,7 +40,10 @@ Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
 - [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 - [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
 - [TDD/BDD/OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
-- [Hosting/Deployment/DNS](https://github.com/bencasalino/Knowledge/wiki/patterns) 
+- [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) 
+
+Hosting/Deployment/DNS
+- [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
 
 
