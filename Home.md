@@ -22,13 +22,14 @@ DOM-EVENTS/API/EXPRESS/JSON/ROUTING/QUERIES
 - [JSON](https://github.com/bencasalino/Knowledge/wiki/josn)
 - [API](https://github.com/bencasalino/Knowledge/wiki/api)
 - [EXPRESS](https://github.com/bencasalino/Knowledge/wiki/josn)
+- [NODE/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 Databases/SQL
 - [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL)
 - [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
 
 
-Testing
+Testing/TDD
 - [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress)
 - [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
@@ -39,11 +40,18 @@ Debugging/Error Handling/Dev Tools
 Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
 - [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 - [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
-- [TDD/BDD/OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
+- [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 - [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) 
+- [Data Visualization](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
 
 Hosting/Deployment/DNS
 - [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
+
+Git/Version Control/CLI
+
+VsCode/IDE/Linter/Extensions 
+
+
 
 
 
