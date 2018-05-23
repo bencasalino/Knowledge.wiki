@@ -39,3 +39,9 @@ HTTPS - Hypertext Transfer Protocol (Secure):  The 'S' stands for 'Secure'. It m
 
 #GraphQL
 GraphQL is all about data communication. You have a client and a server and both of them need to talk with each other. The client needs to tell the server what data it needs, and the server needs to fulfill this client’s data requirement with actual data. GraphQL steps into the middle of this communication.
+
+
+
+Define Mutable/immutable and Temporal Dead Zone: 
+
+
