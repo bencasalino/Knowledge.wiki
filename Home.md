@@ -15,9 +15,11 @@ Front End Frameworks
 - [Vue](https://github.com/bencasalino/Knowledge/wiki/css)
 - [React](https://github.com/bencasalino/Knowledge/wiki/css)
 
-DOM/API/EXPRESS/JOSN
+DOM-EVENTS/API/EXPRESS/JSON/ROUTING/QUERIES
 - [DOM](https://github.com/bencasalino/Knowledge/wiki/dom)
-- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom)
+- [JSON](https://github.com/bencasalino/Knowledge/wiki/josn)
+- [API](https://github.com/bencasalino/Knowledge/wiki/api)
+- [EXPRESS](https://github.com/bencasalino/Knowledge/wiki/josn)
 
 
 Debugging/Error Handling/Dev Tools 
