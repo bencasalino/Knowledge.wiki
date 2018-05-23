@@ -7,7 +7,7 @@
 
 *** 
 
-###### :large_blue_diamond: JavaScript
+###### :large_orange_diamond: JavaScript
 
  [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1)
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
@@ -20,7 +20,7 @@
 
 *** 
 
-###### DOM/API
+######  :beginner: DOM/API
 
 [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/josn)
 | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
@@ -31,24 +31,24 @@
 
 ***
 
-###### Testing/TDD
+###### :vertical_traffic_light: Testing/TDD
 
  [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
-###### Debugging/Error Handling/Dev Tools 
+###### :construction: Debugging/Error Handling/Dev Tools 
  [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
-###### Hosting/Deployment
+###### :rocket: Hosting/Deployment
  [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
-###### Git/Version Control
+###### :recycle: Git/Version Control
  [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/git)
 | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
 ***
 
-###### Reference/Tools
+###### :wrench: Reference/Tools
  [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 
  [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
