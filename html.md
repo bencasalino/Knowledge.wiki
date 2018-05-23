@@ -16,17 +16,14 @@
 **ctx:** context used to select/create polygons
 
 **ctx.fillStyle = “#ffffff”;** ← what hex color the rectangle will be.
-
+```
 ctx.fillRect (
 0, ← x coordinate start
-
 0, ← y coordinate start
-
 0, ← how far to fill/stretch horizontally/x
-
 0, ← how far to fill/stretch vertically/y
-
 )
+```
 
 ```
  <canvas id="myCanvas" width="600px" height="400px">
