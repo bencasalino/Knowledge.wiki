@@ -39,7 +39,7 @@
  [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
 ###### :rocket: Hosting/Deployment
- [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
+ [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
 ###### :recycle: Git/Version Control
  [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/git)
@@ -52,7 +52,7 @@
  [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
 |  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
- [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) | [Data Visualization](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
+ [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) | [Data Visualization/D3](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
 
 *** 
 
