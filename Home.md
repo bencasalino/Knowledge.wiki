@@ -6,14 +6,14 @@
 
 *** 
 
-###### ==JavaScript==
+###### :large_blue_diamond: JavaScript
 
  [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
 | [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/html)
 
-Front End Frameworks
+###### :large_blue_diamond: Front End Frameworks
 
 [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
