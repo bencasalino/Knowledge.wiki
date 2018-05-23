@@ -22,7 +22,7 @@
 
 ######  :beginner: DOM/API | Databases/SQL
 
-[DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express)
+[DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/json) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express)
 | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 
