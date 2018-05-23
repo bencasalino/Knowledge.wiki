@@ -29,6 +29,7 @@ Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
 - [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 - [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
 - [TDD/BDD/OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
+- [Hosting/Deployment/DNS](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
 
 
