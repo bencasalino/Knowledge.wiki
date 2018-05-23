@@ -48,3 +48,7 @@ ctx.fillRect (
 ```
 # Miscellaneous HTML Notes
 [Markdown Cheat Sheet](https://beegit.com/markdown-cheat-sheet)
+
+[Markdown Emoji Reference Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
+
+> Mac Emoji (keyboard shortcut): CTRL + CMD + Space
