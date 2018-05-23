@@ -5,6 +5,7 @@ CSS Preprocessing
 CLI: 
 >  sudo gem install sass
 
+SASS Watch command: 
 > sass --watch input.scss:output.css
 
 Variables:
