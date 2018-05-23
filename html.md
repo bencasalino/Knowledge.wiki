@@ -26,10 +26,13 @@ ctx.fillRect (
 
 ```
  <canvas id="myCanvas" width="600px" height="400px">
-   </canvas>
+ </canvas>
  <script>
+
    var canvas = document.getElementById("myCanvas");
    var ctx = canvas.getContext("2d");
    ctx.fillStyle = "#133180";
    ctx.fillRect(0, 0, 600, 120);
+
+ </script>
 ```
