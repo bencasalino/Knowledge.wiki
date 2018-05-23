@@ -188,6 +188,7 @@ Fixed
 ```
 
 > place-items: center center; 
+
 > Note: will do justify content and align items in a single CSS Property
 
 
