@@ -11,7 +11,7 @@
 
  [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1)
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
-| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/js3)
+| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/control-flow)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/es6)
 
 ###### Front End Frameworks (VueX/Redux/Styled Components) 
@@ -22,7 +22,7 @@
 
 ######  :beginner: DOM/API | Databases/SQL
 
-[DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/josn)
+[DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/express)
 | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 
@@ -55,9 +55,4 @@
 
 ###### :books: Learning
  [GraphQL](https://github.com/bencasalino/Knowledge/wiki/graphql) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | [P5js](https://github.com/bencasalino/Knowledge/wiki/p5js) | [PostCSS/CSSinJs](https://github.com/bencasalino/Knowledge/wiki/postcss)  
-
-
-
-
-
 
