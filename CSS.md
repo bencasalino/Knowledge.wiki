@@ -24,3 +24,9 @@ For example, that our viewport is 1440px wide and 800px tall, if we set element 
 
 If the viewport was instead 800px width and 1440px tall, we’d get the exact opposite result.
 
+**Autoprefixer** This will use the data based on current browser popularity and property support to apply prefixes for you. (example: moz and web-kit) 
+
+**CSS calc()** - allows functions on specific CSS properties. Used commonly for positioning an object with a margin or to auto size form fields to fit a container.
+```
+    width : calc(100% - 80px); (property is width, expression is the subtraction)
+```
