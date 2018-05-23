@@ -34,9 +34,6 @@
 
  [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
-###### :construction: Debugging/Error Handling/Dev Tools 
- [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
-
 ###### :rocket: Hosting/Deployment
  [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
@@ -51,10 +48,16 @@
  [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
 |  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
+###### :construction: Debugging/Error Handling/Dev Tools 
+ [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
+
+
  [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | [ChartJs](https://github.com/bencasalino/Knowledge/wiki/chartjs) 
 
-
 *** 
+
+###### :books: Learning
+ [GraphQL](https://github.com/bencasalino/Knowledge/wiki/graphql) 
 
 
 
