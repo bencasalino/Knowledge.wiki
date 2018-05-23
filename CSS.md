@@ -78,3 +78,31 @@ Disadvantages to BEM:
 -	Markup became bloated with all those long class names
 -	You needed to explicitly extend every ui component whenever you wanted to reuse
 -	Markup became unnecessarily semantic
+
+
+Display Inline vs Block Elements: 
+block: Will force a line break after a block element (ex: p, form, section, div, main, head, ul, nav)
+inline: Can NOT have width and height set. Respects left/right padding/margin but NOT top/bottom (ex: a, button, span, img, br & form fields)
+inline-block: Allows other elements to sit left/right. Respects top/bottom margin padding AND height/width
+
+
+Media Queries/Responsive Design: 
+CSS Media Queries: the @media rule is used to define different style rules for different media types/devices. Media queries look at the capability of the device, and can be used to check:
+-width and height of the viewport
+-width and height of the device
+-orientation (is the tablet/phone in landscape or portrait mode?)
+-resolution
+Sample media query: 
+@media screen and (min-width: 480px) {
+// code to be applies to query when the min screen width is 480px or less
+}
+
+
+
+normalize vs reset 
+
+box sizing 
+
+clearfix 
+
+
