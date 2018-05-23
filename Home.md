@@ -52,7 +52,8 @@
  [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) | [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
 |  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
 
- [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) | [Data Visualization/D3](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
+ [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | [ChartJs](https://github.com/bencasalino/Knowledge/wiki/chartjs) 
+
 
 *** 
 
