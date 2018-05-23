@@ -1,15 +1,17 @@
 # Handlebars/Templating
 **Handlebars** Templating language for server side. Renders into HTML and sends to the browser. 
 
+Define the difference between {{ }} vs {{{ }}}
+
 > {{{ body }}} - triple “stash” is used when….
 
 > {{ component }} - double “stash” is used when… 
 
-If block helper: {{#if _____}} {{/#if}} 
+**If block helper** {{#if _____}} {{/#if}} 
 
-Each block helper: {{#each ______ }}}    {{/#each}}
+**Each block helper** {{#each ______ }}}    {{/#each}}
 
-Handlebars reference docs: http://handlebarsjs.com/builtin_helpers.html 
+**Handlebars Docs** http://handlebarsjs.com/builtin_helpers.html 
 
 # Canvas/HTML5
 
