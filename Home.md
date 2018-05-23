@@ -2,7 +2,7 @@
 
 ###### :large_blue_diamond: Web Markup & Layout/Styling
 
-[HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/sass) | 
+[HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | 
 [Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
 *** 
@@ -51,13 +51,10 @@
 ###### :construction: Debugging/Error Handling/Dev Tools 
  [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
-
- [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | [ChartJs](https://github.com/bencasalino/Knowledge/wiki/chartjs) 
-
 *** 
 
 ###### :books: Learning
- [GraphQL](https://github.com/bencasalino/Knowledge/wiki/graphql) 
+ [GraphQL](https://github.com/bencasalino/Knowledge/wiki/graphql) | [D3](https://github.com/bencasalino/Knowledge/wiki/d3) | | [P5js](https://github.com/bencasalino/Knowledge/wiki/p5js) | | [PostCSS/CSSinJs](https://github.com/bencasalino/Knowledge/wiki/postcss)  
 
 
 
