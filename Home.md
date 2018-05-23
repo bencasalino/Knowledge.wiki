@@ -18,7 +18,7 @@
 
  ######  [Control Flow](https://github.com/bencasalino/Knowledge/wiki/control-flow) - Scope, Async, Hoisting/Closures 
 
- ###### [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) ES6, Babel & TypeScript
+ ###### [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) -  ES6, Babel & TypeScript
 
 ###### Front End Frameworks [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
