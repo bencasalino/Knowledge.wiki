@@ -15,6 +15,9 @@ Front End Frameworks
 - [Vue](https://github.com/bencasalino/Knowledge/wiki/css)
 - [React](https://github.com/bencasalino/Knowledge/wiki/css)
 
+Debugging/ Error Handling 
+- [debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
+
 Reference/Tools/Definitions/Snippets/Boilerplate
 - [reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 - [Decoupled Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
