@@ -100,54 +100,85 @@ vertical alignment, block vs inline, box shadow props, bootstrap/found/materiliz
  *** 
 
 # Display Inline vs Block Elements: 
-block: Will force a line break after a block element (ex: p, form, section, div, main, head, ul, nav)
+
+block
+> Will force a line break after a block element (ex: p, form, section, div, main, head, ul, nav)
 inline: Can NOT have width and height set. Respects left/right padding/margin but NOT top/bottom (ex: a, button, span, img, br & form fields)
-inline-block: Allows other elements to sit left/right. Respects top/bottom margin padding AND height/width
+
+inline-block
+> Allows other elements to sit left/right. Respects top/bottom margin padding AND height/width
+
+inline: 
+> default
 
 *** 
 
 # Media Queries/Responsive Design: 
-CSS Media Queries: the @media rule is used to define different style rules for different media types/devices. Media queries look at the capability of the device, and can be used to check:
+
+CSS Media Queries
+>  the @media rule is used to define different style rules for different media types/devices. Media queries look at the capability of the device, and can be used to check:
+
 -width and height of the viewport
+
 -width and height of the device
--orientation (is the tablet/phone in landscape or portrait mode?)
+
+-orientation (is the tablet/phone in landscape or portrait mode)
+
 -resolution
+
 Sample media query: 
+```
 @media screen and (min-width: 480px) {
 // code to be applies to query when the min screen width is 480px or less
 }
-
+```
 
  *** 
-normalize vs reset 
+
+Normalize vs Reset
 
 *** 
-box sizing 
- ** 
-clearfix 
+
+Box-Sizing Fix & Box Model 
+
+ *** 
+
+Clearfix 
   
  *** 
 
-CSS Variables
-Declaration(at top) -  
+# CSS Variables
+
+Declaration(at top): 
+``` 
 root: {
 --black:#00000;
 --yellow: #ff38da;
 }
-Invoking - color: var(--yellow);
+```
+
+Invoking:
+```color: var(--yellow);```
 
  ***
-Box Shadow Properties: 
-and clocksie order 
+
+#Box Shadow Properties
+
+_will update_
+
 
 *** 
 
 # CSS Specificity 
 
 > 1 inline 
+
 > 2 id 
+
 > 3 class
+
 > 4 tag 
+
 > !important, tag will override 
 
 
