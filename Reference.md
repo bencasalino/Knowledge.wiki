@@ -13,4 +13,5 @@ Design Patterns: Patterns are formalized best practices that the programmer can 
 
 Example: Accumulator Pattern: define the variable, iterate over the array, return the variable. 
 
-
+RegEx
+Guide: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions 
