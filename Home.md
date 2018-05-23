@@ -19,13 +19,11 @@ DOM-EVENTS/API/EXPRESS/JSON/ROUTING/QUERIES
 - [NODE/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 Databases/SQL
-- [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL)
-- [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
+- [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
 
 
 Testing/TDD
-- [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress)
-- [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
+- [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
 
 Debugging/Error Handling/Dev Tools 
