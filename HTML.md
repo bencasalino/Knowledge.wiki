@@ -1,15 +1,18 @@
 # Handlebars/Templating
-**Handlebars** Is a server side templating language that renders into HTML and then sends to the browser. 
-
-Define the difference between {{ }} vs {{{ }}}
+**Handlebars**  - Is a server side templating language that renders into HTML and then sends to the browser. 
 
 > {{{ body }}} - triple “stash” is used when….
 
 > {{ component }} - double “stash” is used when… 
 
-**If block helper** {{#if _____}} {{/#if}} 
 
-**Each block helper** {{#each ______ }}}    {{/#each}}
+## Conditionals 
+
+**If block helper** 
+> {{#if }} {{/#if}} 
+
+**Each block helper** 
+> {{#each }}}    {{/#each}}
 
 **Handlebars Docs** http://handlebarsjs.com/builtin_helpers.html 
 
@@ -25,7 +28,9 @@ Define the difference between {{ }} vs {{{ }}}
 
 **ctx.fillStyle = “#ffffff”;** ← what hex color the rectangle will be.
 
-How to fill a rectangle:
+## How to fill a rectangle:
+
+##### CSS
 ```
 ctx.fillRect (
 0, ← x coordinate start
@@ -35,6 +40,7 @@ ctx.fillRect (
 )
 ```
 
+##### HTML
 ```
  <canvas id="myCanvas" width="600px" height="400px">
  </canvas>
@@ -46,7 +52,9 @@ ctx.fillRect (
    ctx.fillRect(0, 0, 600, 120);
  </script>
 ```
+
 # Miscellaneous Section Notes
+
 [Markdown Cheat Sheet](https://beegit.com/markdown-cheat-sheet)
 
 [Markdown Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
