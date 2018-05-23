@@ -4,16 +4,16 @@ Web Markup & Layout/Styling/CSS
 
 JavaScript
 - [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
-- [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
-- [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
-- [Higher Order Functions/ES6](https://github.com/bencasalino/Knowledge/wiki/html)
+| [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
+| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/html)
+| [ES6](https://github.com/bencasalino/Knowledge/wiki/html)
 
 Front End Frameworks 
 - [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/css) |  [React](https://github.com/bencasalino/Knowledge/wiki/css)
 
 DOM/API
-- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [EXPRESS](https://github.com/bencasalino/Knowledge/wiki/josn)
-| [NODE/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
+- [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/josn)
+| [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 Databases/SQL
 - [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
@@ -24,7 +24,7 @@ Testing/TDD
 
 
 Debugging/Error Handling/Dev Tools 
-- [debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
+- [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
 Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
 - [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
