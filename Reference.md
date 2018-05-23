@@ -15,3 +15,17 @@ Example: Accumulator Pattern: define the variable, iterate over the array, retur
 
 RegEx
 Guide: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions 
+
+# Bits/Binary
+
+Bits are any kind of two-valued things, usually described as zeros and ones. Inside the computer, they take forms such as a high or low electrical charge, a strong or weak signal, or a shiny or dull spot on the surface of a CD. Any piece of discrete information can be reduced to a sequence of zeros and ones and thus represented in bits.
+
+For example, we can express the number 13 in bits. It works the same way as a decimal number, but instead of 10 different digits, you have only 2, and the weight of each increases by a factor of 2 from right to left. Here are the bits that make up the number 13, with the weights of the digits shown below them:
+
+   0   0   0   0   1   1   0   1 ← number trying to get (13) 
+ 128  64  32  16   8   4   2   1 ← binary digits (Similarly, given 64 binary digits, you can represent 264 different numbers, which is about 18 quintillion (an 18 with 18 zeros after it). That’s a lot.)
+
+So that’s the binary number 00001101. Its non-zero digits stand for 8, 4, and 1, and add up to 13.
+
+For non-whole numbers js can store up to 15 zeros for decimals. 
+
