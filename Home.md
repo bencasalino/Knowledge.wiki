@@ -9,12 +9,12 @@
 
 ###### :large_orange_diamond: JavaScript
 
- [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables,Operators,Statements,Expressions, Functions
+ [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables, Operators/Math, Statements/Expressions & Functions
 
 
-| [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
-| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/control-flow)
-| [ES6](https://github.com/bencasalino/Knowledge/wiki/es6)
+| [Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2) - Arrays, Objects, Loops & Condtitionals
+| [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/control-flow) - Scope, Async, Hoisting/Closures 
+| [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) ES6, Babel, TypeScript
 
 ###### Front End Frameworks (VueX/Redux/Styled Components) 
 
