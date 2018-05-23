@@ -9,7 +9,7 @@
 
 ###### :large_orange_diamond: JavaScript
 
- [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1)
+ [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) [fdsdf]
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
 | [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/control-flow)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/es6)
