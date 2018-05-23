@@ -105,4 +105,40 @@ box sizing
 
 clearfix 
 
+CSS Variables
+Declaration(at top) -  
+root: {
+--black:#00000;
+--yellow: #ff38da;
+}
+Invoking - color: var(--yellow);
+
+Box Shadow Properties: 
+
+CSS Specificity 
+1 inline 
+2 id 
+3 class
+4 tag 
+!important tag will override 
+
+If its a points in a tie the lowest will win (cascading) 
+Css engines read specificity from RIGHT TO LEFT 
+
+
+Static - default
+Sticky - stuck when scrolling 
+Absolute - breaks flow needs the parent to be “relative” - gives you x y cordinates “positon this absolute...relative to the parentd container” 
+Relative  - reference for absolute positioning
+Fixed -  breaks flow things can do under
+
+Vertical Align (via flexbox): centers the cross and main axis of the items in the container.
+.container {
+    display: flex;
+    justify-content: center; (aligns on the main axis)
+    align-items/content: center;  (aligns on the cross axis)
+}
+place-items: center center; ← will do justify content and align items in a single CSS Property
+
+
 
