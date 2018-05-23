@@ -47,5 +47,4 @@ ctx.fillRect (
  </script>
 ```
 # Miscellaneous HTML Notes
-
-test
+[Markdown Cheat Sheet](https://beegit.com/markdown-cheat-sheet)
