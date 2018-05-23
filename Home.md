@@ -9,7 +9,11 @@
 
 ###### :large_orange_diamond: JavaScript
 
- [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) [fdsdf]
+ [Data Types](https://github.com/bencasalino/Knowledge/wiki/js1)
+
+Variables,Operators,Statements,Expressions, Functions
+
+
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/js2)
 | [Control Flow/Async](https://github.com/bencasalino/Knowledge/wiki/control-flow)
 | [ES6](https://github.com/bencasalino/Knowledge/wiki/es6)
