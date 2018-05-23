@@ -12,13 +12,13 @@
 
 ###### :large_orange_diamond: JavaScript
 
- [General & Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables, Operators/Math, Statements/Expressions & Functions
+ ###### [General & Data Types](https://github.com/bencasalino/Knowledge/wiki/js1) - Variables, Operators/Math, Statements/Expressions & Functions
 
- [Objects & Arrays](https://github.com/bencasalino/Knowledge/wiki/js2) - Arrays, Objects, Loops & Conditionals
+ ######  [Objects & Arrays](https://github.com/bencasalino/Knowledge/wiki/js2) - Arrays, Objects, Loops & Conditionals
 
- [Control Flow](https://github.com/bencasalino/Knowledge/wiki/control-flow) - Scope, Async, Hoisting/Closures 
+ ######  [Control Flow](https://github.com/bencasalino/Knowledge/wiki/control-flow) - Scope, Async, Hoisting/Closures 
 
- [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) ES6, Babel & TypeScript
+ ###### [ES6](https://github.com/bencasalino/Knowledge/wiki/es6) ES6, Babel & TypeScript
 
 ###### Front End Frameworks [MVC](https://github.com/bencasalino/Knowledge/wiki/mvc) | [Vue](https://github.com/bencasalino/Knowledge/wiki/vue) |  [React](https://github.com/bencasalino/Knowledge/wiki/react)
 
