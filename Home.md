@@ -1,7 +1,8 @@
 Web Markup & Layout/Styling
 
 [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/css)
-- [Flexbox](https://github.com/bencasalino/Knowledge/wiki/css) | [Grid](https://github.com/bencasalino/Knowledge/wiki/css) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
+
+[Flexbox](https://github.com/bencasalino/Knowledge/wiki/css) | [Grid](https://github.com/bencasalino/Knowledge/wiki/css) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
 
 JavaScript
 - [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
@@ -19,33 +20,38 @@ DOM/API
 | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
 Databases/SQL
-- [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
+
+ [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
 
 
 Testing/TDD
-- [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
+ [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
 Debugging/Error Handling/Dev Tools 
-- [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
-
-Reference/Tools/Definitions/Snippets/Boilerplate/Concepts
-- [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
-- [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
-- [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
-- [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) 
-- [Data Visualization](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
+ [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
 Hosting/Deployment
-- [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
+ [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
 Git/Version Control
-- [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/hosting)
+ [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/hosting)
 | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
+***
+Reference/Tools
+ [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 
-VsCode/IDE/Linter/Extensions 
+ [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
+|  [OOP/Functional](https://github.com/bencasalino/Knowledge/wiki/patterns) 
+
+ [jQuery](https://github.com/bencasalino/Knowledge/wiki/jQuery) 
+
+ [Data Visualization](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
+
+
+
 
 
 
