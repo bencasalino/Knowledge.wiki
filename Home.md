@@ -1,4 +1,4 @@
-Web Markup & Layout/Styling
+###### Web Markup & Layout/Styling
 
 [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS/PostCSS](https://github.com/bencasalino/Knowledge/wiki/css)
 
@@ -6,7 +6,7 @@ Web Markup & Layout/Styling
 
 *** 
 
-JavaScript
+###### JavaScript
 
  [Data Types](https://github.com/bencasalino/Knowledge/wiki/html)
 | [Functions/Arrays/Objects](https://github.com/bencasalino/Knowledge/wiki/html)
@@ -19,35 +19,35 @@ Front End Frameworks
 
 *** 
 
-#### DOM/API
-##### DOM/API
 ###### DOM/API
 
 [DOM](https://github.com/bencasalino/Knowledge/wiki/dom) | [JSON](https://github.com/bencasalino/Knowledge/wiki/josn) | [API](https://github.com/bencasalino/Knowledge/wiki/api) | [Express](https://github.com/bencasalino/Knowledge/wiki/josn)
 | [Node/NPM](https://github.com/bencasalino/Knowledge/wiki/node)
 
-Databases/SQL
+###### Databases/SQL
 
  [PostgreSQL](https://github.com/bencasalino/Knowledge/wiki/PostgreSQL) | [Knex](https://github.com/bencasalino/Knowledge/wiki/knex)
 
+***
 
-Testing/TDD
+###### Testing/TDD
 
  [Cypress](https://github.com/bencasalino/Knowledge/wiki/cypress) | [Mocha/Chai/Assert](https://github.com/bencasalino/Knowledge/wiki/cypress)
 
-Debugging/Error Handling/Dev Tools 
+###### Debugging/Error Handling/Dev Tools 
  [Debugging](https://github.com/bencasalino/Knowledge/wiki/debugging)
 
-Hosting/Deployment
+###### Hosting/Deployment
  [Heroku/Firebase/](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
-Git/Version Control
+###### Git/Version Control
  [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/hosting)
 | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
 ***
-Reference/Tools
+
+###### Reference/Tools
  [Reference](https://github.com/bencasalino/Knowledge/wiki/reference) 
 
  [Client/Server](https://github.com/bencasalino/Knowledge/wiki/decoupled) 
@@ -57,7 +57,7 @@ Reference/Tools
 
  [Data Visualization](https://github.com/bencasalino/Knowledge/wiki/DataVisualization) 
 
-
+*** 
 
 
 
