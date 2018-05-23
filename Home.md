@@ -38,7 +38,7 @@
  [Heroku/Firebase](https://github.com/bencasalino/Knowledge/wiki/hosting) 
 
 ###### :recycle: Git/Version Control
- [Git/Github](https://github.com/bencasalino/Knowledge/wiki/hosting) | [CLI](https://github.com/bencasalino/Knowledge/wiki/git)
+ [Git/Github](https://github.com/bencasalino/Knowledge/wiki/git) | [CLI](https://github.com/bencasalino/Knowledge/wiki/cli)
 | [VsCode](https://github.com/bencasalino/Knowledge/wiki/vscode) 
 
 
