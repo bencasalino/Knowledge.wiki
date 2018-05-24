@@ -17,6 +17,8 @@ https://scotch.io/tutorials/how-to-deploy-a-node-js-app-to-heroku
 # Nodemon
 # CORS
 
+[Best CORS Article](https://www.codecademy.com/articles/what-is-cors)
+
 > Resources on servers (like web pages) often make requests to load resources on other servers. CORS gives access to each side to communicate and send resources. 
 
 > When you use a web browser, you are likely attempting to access a distinct website (hosted on a server). Websites often request these hosted resources from different locations (servers) on the Internet. Security policies on servers mitigate the risks associated with requesting assets hosted on different server and an example of a security policy: __same-origin__
@@ -39,7 +41,7 @@ As you can see, not having a security policy can be risky, but a security policy
 
 A request for a resource (like an image or a font) outside of the origin is known as a cross-origin request. CORS (cross-origin resource sharing) manages cross-origin requests. AKA Same Origin Policy. 
 
-## Node 
+## CORS with Node 
 
 
 Implementing the request headers to set up CORS correctly depends on the language and framework of the backend.
@@ -47,7 +49,7 @@ For example, if you are using Node, you can use setHeader(), as shown below:
 
 > response.setHeader('Content-Type', 'text/html');
 
-If you are using Express, you can use CORS middleware:
+## CORS with Express (via middleware) 
 
 > $ npm install cors
 
