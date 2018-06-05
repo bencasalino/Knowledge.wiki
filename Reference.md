@@ -71,10 +71,6 @@ SSL and TLS
 > Are two popular protocols used on top of HTTP to make HTTP into HTTPS, and therefore a secure protocol for transferring data.
  
 
-# GraphQL
-
-> GraphQL is all about data communication. You have a client and a server and both of them need to talk with each other. The client needs to tell the server what data it needs, and the server needs to fulfill this client’s data requirement with actual data. GraphQL steps into the middle of this communication.
-
 Mutable/immutable and Temporal Dead Zone
 > define
 
@@ -158,3 +154,46 @@ Swift
 
 Java
 > Java is a popular object-oriented general purpose programming language that is relatively infamous in the web development community. The reason for this is twofold: primarily Java is overkill for most web applications and the time required to implement a change takes a lot longer in comparison to a lot of the previously mentioned languages. Java is still definitely used in the web development community, one famous example being Twitter which was initially running Ruby on Rails, switched over to Java to meet their scaling demands.
+
+# Data 
+
+## Relational Databases 
+
+SQL / mySQL 
+> The most frequently used way to store data is through a SQL database, SQL stands for Structured Query Language, and in essence, that means your data gets stored in a structured manner but is still accessible in its raw form. SQL databases are notable for their relational structure with tables. Think of these tables as data “types” (consider Users and Purchases as two separate tables) and the relationship between them being how many Users purchased a certain item. Each row in this table is a single data point, also referred to as a “record,” and each column is a property of this data point.
+
+MariaDB 
+> MariaDB is a fork (alternate version) of MySQL with a focus to remain free to use. 
+
+Postgres / PostgreSQL 
+> define 
+
+## Non relational Databases / NoSQL
+> A bit newer to the scene, but rapidly gaining popularity are NoSQL databases. NoSQL databases appear very similar to JSON file structures: one big tree or list of data, without any real relationships between two data points or entities. These databases are super efficient and very fast. Take for example a request for User data, with a SQL database it will need to request and receive each relationship of the User entity before being able to respond with the data, whereas with a NoSQL database it can simply grab the data points in the list and respond with them. What NoSQL gains in speed, it makes the tradeoff in building data relationships.
+
+
+MongoDB
+> The most popular NoSQL database currently is MongoDB. MongoDB is noticeably faster than SQL databases they use flat JSON-like documents with schemas, instead of full-fledged tables. These allow the retrieval of data to be very efficient and keeps the data structure reasonably uncomplicated. MongoDB also gets paired up very often with Node-based environments. 
+
+Redis 
+> databases available for use. Redis is even more simplified than MongoDB databases as Redis only allow key-value pairs (an id name with its value). MongoDB is used primarily as a regular database to store user data, items storage, etc., whereas Redis excels in storing smaller values like sessions, chats, and transactions.
+
+REST
+> In the context of APIs, REST has been the most popular way for web APIs to communicate with one another. REST stands for Representational State Transfer and allows you to transfer and manipulate data over a protocol (e.g., HTTP(S) or (S)FTP) connection through an XMLHttpRequest, usually utilizing AJAX in your JavaScript code, or equivalent in your stack.
+
+> Process... you make the data you would like to expose (share or made visible for the API) through a link on your server (e.g., /server/users). Then, when users point their AJAX request to that link and pass the proper parameters or credentials, they will be able to receive that data in their application. These steps are achieved by using four basic commands when using the HTTP(S) connection: to retrieve data (“GET” request), provide or create data (“POST” request), update or replace existing data (“PUT” request) and to delete data (“DELETE” command). These are usually abbreviated to CRUD which stands for Create, Read, Update and Delete.
+
+
+# GraphQL
+
+ GraphQL 
+> is all about data communication. You have a client and a server and both of them need to talk with each other. The client needs to tell the server what data it needs, and the server needs to fulfill this client’s data requirement with actual data. GraphQL steps into the middle of this communication.
+
+Falcor 
+> Netflix's version of GraphQL 
+
+> Both these languages solve the same problem of being able to fetch data programmatically. GraphQL is a bit more advanced than Falcor, but that also means it has a steeper learning curve. What these languages do is that instead of pinging multiple endpoints for various data points (consider /api/users/ and /api/products/ to fetch all the users and products in order to match which products a user has) these languages allow you to ping just one endpoint (e.g., /api/data/) and be able to tell it exactly what you want (this is called a query). Your query could be a simple request of providing you with a list of users, but even more complicated requests such as the top three users, with their ten most recent purchases and the top three friends they interact with the most. All of this is possible by merely asking that single endpoint what you need.
+
+> There are many advantages, but the real benefit is that a frontend developer can change just about everything about the client side of the application, without needing a backend developer’s assistance. This feature alone provides greater autonomy for each developer and faster iterations over the product.
+
+ 
