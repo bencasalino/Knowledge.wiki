@@ -124,3 +124,37 @@ Cross-platform
 
 Native vs. PWA vs. Hybrid: 
 > These are different types of smartphone applications. A native application is written specifically for one platform, most commonly Java for Android and Swift for iOS respectively. Progressive Web Apps (PWAs) are a very new method to create smartphone apps where a web application runs on a smartphone without any installation required. Lastly, hybrid applications are applications which are written for the web but then passes through a program that uses that code and outputs native code (e.g., Cordova).
+
+
+## Languages 
+
+PHP / Laravel / Wordpress / Drupal 
+> PHP the Hypertext Preprocessor is a server-side scripting language that often gets paired with JavaScript instead of Node.js. PHP is still in extensive use today for its ease of use, availability, and compatibility (it still powers the majority of servers). PHP has grown to the point of being used now as a general-purpose programming language on the web instead of just a scripting language. It’s still receiving frequent updates and has a variety of tutorials for anyone willing to get started with it. PHP has also seen tremendous leaps recently with the official release of PHP version 7, adding significant improvements such as an updated engine, twice the speed, better error handling, and more.
+
+Ruby / Rails / Gem
+> Ruby is a dynamic, object-oriented general-purpose programming language, the first official programming language in this list. Ruby is a well-liked and popular choice for programming languages for its wide variety of uses and stable releases. On the web, Ruby has been popular since the advent of Ruby on Rails which we will get into in our frameworks section.
+
+Python / Framework-Django 
+> Python is an interpreted, general-purpose programming language. Just like Ruby, Python is famous for its variety of use cases and simple programming typing style. Python is also used a lot in University classes of Computer Science making the language very well known throughout the community as students enter the work field. Python also has a popular web framework (Django) which we will get into, but it’s important to know that if you’re interested in going into any of the fields of Artificial Intelligence, Machine Learning or Big Data that you will need this. Python is irreplaceable due to its frequent use in tutorials and examples, mainly if you will be processing vast amounts of data.
+
+Golang / Go 
+> Golang (or Go) is one of the newer languages in web development but it has exploded in popularity. It is a typed and compiled language known for its minimalistic approach and focus on developer experience. The language was created by Google and has quickly grown in popularity with top tech companies as their favorite language to build micro-services.
+
+
+ASP.NET / Sitecore
+> ASP.NET is a server-side programming language designed by Microsoft in order to create dynamic pages back in 2002. .NET has evolved since then and is still used, e.g., Sitecore.
+
+C#
+> C# (pronounced C-sharp) is a C-language derivative general purpose programming language designed by Microsoft that takes the object-oriented nature of C++ further. This language can be used online for the server-side but gets commonly used for Windows-based programming, especially for games. One of the best-known uses of C# is in the game engine Unity 3D.
+
+C++ 
+> define 
+
+Rust 
+> define 
+
+Swift 
+> define 
+
+Java
+> Java is a popular object-oriented general purpose programming language that is relatively infamous in the web development community. The reason for this is twofold: primarily Java is overkill for most web applications and the time required to implement a change takes a lot longer in comparison to a lot of the previously mentioned languages. Java is still definitely used in the web development community, one famous example being Twitter which was initially running Ruby on Rails, switched over to Java to meet their scaling demands.
