@@ -15,8 +15,7 @@ Stack: These are our language, tools, utilities, frameworks, networks and servic
 Full-stack
 >  A full-stack developer is a developer who can program both an application’s frontend and its backend. This is a reasonably complicated skill to master as frontend programming is very different from backend programming and each requires a unique way of thinking.
 
-PWA 
-> 
+
 
 CDN 
 > content delivery network
@@ -49,8 +48,9 @@ Bits
 
 ```
    0   0   0   0   1   1   0   1 ← number trying to get (13) 
- 128  64  32  16   8   4   2   1 ← binary digits (Similarly, given 64 binary digits, you can represent 264 different numbers, which is about 18 quintillion (an 18 with 18 zeros after it). That’s a lot.)
+ 128  64  32  16   8   4   2   1 ← binary digits 
 ```
+> (Similarly, given 64 binary digits, you can represent 264 different numbers, which is about 18 quintillion (an 18 with 18 zeros after it). That’s a lot.)
 
 > So that’s the binary number 00001101. Its non-zero digits stand for 8, 4, and 1, and add up to 13.
 > For non-whole numbers js can store up to 15 zeros for decimals. 
@@ -71,11 +71,11 @@ SSL and TLS
 > Are two popular protocols used on top of HTTP to make HTTP into HTTPS, and therefore a secure protocol for transferring data.
  
 
-#GraphQL
+# GraphQL
 
 > GraphQL is all about data communication. You have a client and a server and both of them need to talk with each other. The client needs to tell the server what data it needs, and the server needs to fulfill this client’s data requirement with actual data. GraphQL steps into the middle of this communication.
 
-Mutable/immutable and Temporal Dead Zone: 
+Mutable/immutable and Temporal Dead Zone
 > define
 
 
@@ -120,7 +120,7 @@ Markup and Markdown
 > Markup is a generic term for describing languages that describe the format of a document, whereas Markdown is one of these specific languages.
 
 Cross-platform
-> Rhese are applications and programs that can run on different operating systems (MacOS, Windows, Linux) without having to write platform-specific code.
+> These are applications and programs that can run on different operating systems (MacOS, Windows, Linux) without having to write platform-specific code.
 
 Native vs. PWA vs. Hybrid: 
 > These are different types of smartphone applications. A native application is written specifically for one platform, most commonly Java for Android and Swift for iOS respectively. Progressive Web Apps (PWAs) are a very new method to create smartphone apps where a web application runs on a smartphone without any installation required. Lastly, hybrid applications are applications which are written for the web but then passes through a program that uses that code and outputs native code (e.g., Cordova).
