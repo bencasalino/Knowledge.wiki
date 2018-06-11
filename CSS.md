@@ -245,3 +245,47 @@ html {
 }
 ```
 
+
+# Combinator Selectors 
+
+These selectors are used to select child elements and siblings. 
+
+> general child selector (space) ex: A B 
+
+> direct child selector ex: A > B 
+
+> adjacent sibling selector ex:  A + B 
+Selects the element that immediately follows A. 
+
+This would only make the element FOLLOWING the fist child red. 
+```
+table tbody tr:first-child + tr {
+  color: red;
+}
+```
+
+> general sibling selector ex: A ~ B
+Selects ALL siblings of element B that follow A. 
+
+This would select ALL elements after the forth row. 
+```
+table tbody tr:nth-child(4) ~ tr {
+    color: blue;
+}
+```
+# Attribute Selectors 
+A[attr^=val] — Attribute begins with value.
+A[attr|=val] — Attribute begins with value OR is first in a dash separated list.
+A[attr$=val] — Attribute ends with value.
+A[attr*=val] — Value occurs anywhere in attribute.
+A[attr~=val] — Value matches attribute in space separated list.
+
+#Interface selectors 
+
+> :enabled 
+
+> :disabled 
+
+> :checked 
+
+> :default 
