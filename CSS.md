@@ -230,3 +230,18 @@ Vertical Aligment
 
 
 
+# Reset/Normalize 
+[Normalize](https://necolas.github.io/normalize.css/)
+[Eric Meyer Reset 2.0](https://cssreset.com/scripts/eric-meyer-reset-css/)
+
+# Border Box and Box Sizing 
+
+```
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+```
+
