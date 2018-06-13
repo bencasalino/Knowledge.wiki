@@ -1,12 +1,5 @@
 # How to VSCode/Atomize VSCode
 
-## Objectives
-- [X] Install VSCode from the CLI
-- [X] Install 'code' command for CLI
-- [X] Add keyboard shortcuts to toggle Sidebar & Activity Bar
-- [X] Reveal super secret shortcuts of ultimate awesomeness and laziness
-- [X] Describe some useful extensions
-- [X] Explain how to adjust User settings and Extension settings
 
 ## Resources
 - Install VSCode from the CLI
