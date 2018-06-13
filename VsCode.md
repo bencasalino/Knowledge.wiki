@@ -1,4 +1,4 @@
-# How to VSCode/Atomize VSCode
+# VsCode
 
 
 ## Resources
