@@ -2,14 +2,16 @@
 The term **elements** & **node elements** are used interchangeably but when people say the DOM is working with an element it is actually working with a node that __represents__ that element.
 
 
-###### Caching DOM Queries
+### Caching DOM Queries
 Methods that find elements in the DOM tree are called **DOM queries**.
+
 Note: When you need to work with an element more than once, you should use a variable to store the result of this query. This saves the browser looking through the DOM tree to find the same element(s) again. It is known as **caching** the selection. Programmers would say that the variable stores a "reference" to the object in the DOM tree (it is storing the location of the node.)
 
 When people talk about storing elements in variables, they are really storing the location of the element(s) within the DOM tree in a variable. The properties and methods of that element node work on the variable.
 
 
 ### Selecting an individual element node
+
 > getElementById()
 Selects an individual element given the value of its id attribute.
 Note: this is always quickest and most efficient way to access an element since ID's can be repeated.
@@ -19,6 +21,7 @@ Uses CSS selector syntax that would select one or more elements. This method ret
 
 
 ### Selecting multiple elements (known as a NodeList)
+
 > getElementsByClassName()
 Selects one or more elements given the value of their class attribute.
 Note: this method is faster than querySelectorAll().
@@ -43,24 +46,20 @@ firstChild
 lastChild
 
 
-Nodelists: When a DOM method **can** return more that one element, it returns a NodeList (even if it only finds one matching element)
-A Nodelist is a collection of element nodes. Each node is given an index number ( a number that starts at 0, just like arrays)
+**NodeLists** When a DOM method **can** return more that one element, it returns a NodeList (even if it only finds one matching element). A Nodelist is a collection of element nodes. Each node is given an index number ( a number that starts at 0, just like arrays)
 
 Note: Nodelists look like arrays and are numbered like arrays, but they are not actually arrays, they are a type of object called a **collection**.
 
 
 ### Live and Static NodeLists
+
 There are times when you will want to work with the same selection of elements several times, so the NodeList can be stored in a variable and re-used  (rather than collecting the same elements again).
 
 **Live NodeList**
 When a script updates the page, the NodeList is updated at the same time. All methods starting with **getElementsBy** return a live NodeLists. Note: they are faster to generate than static NodeLists.
 
-
 **Static NodeList**
 When a script updates the page the node list is NOTE updated. **querySelectors** return static NodeLists. They reflect the document WHEN the query was made. If the script changes the content on the page the NodeList is NOT updated to reflect those changes.
-
-
-
 
 ###### Breaking down all four parts of the DOM selection method below:
 
@@ -68,17 +67,19 @@ When a script updates the page the node list is NOTE updated. **querySelectors**
 document.getElementById('one')
 ```
 
-document --> Refers to the document object. You always have to access individual elements via the document object.
+**document** --> Refers to the document object. You always have to access individual elements via the document object.
 
-. (member operator) --> The dot notation indicates that the method (on the right) is being applied to the node on the left side of the period.
+**. (member operator)** --> The dot notation indicates that the method (on the right) is being applied to the node on the left side of the period.
 
-method --> The getElementById() method indicates that you want to find the element based upon the value of its ID attribute.
+**method** --> The getElementById() method indicates that you want to find the element based upon the value of its ID attribute.
 
-parameter --> The method needs to know the value of the id attribute on the element you want. It is the parameter of the method.
+**parameter** --> The method needs to know the value of the id attribute on the element you want. It is the parameter of the method.
 
 
 ### the item() Method
+
 There are two ways to select an element form a NodeList:
+
 1. the item() method
 > var firstItem = elements.item(0);
 
@@ -87,12 +88,13 @@ There are two ways to select an element form a NodeList:
 
 Note: Array syntax is preferred over the item() method because it is faster. Before selecting a node form a NodeList, check that is contains nodes. If you repeatedly use the NodeList, store it in a variable.
 
-
+### Steps for DOM selecting/updating
 
 1. Find the element nodes
 ```
 var elements = document.getElementsByClassName("soccer"); // finds "soccer" elements
 ```
+
 2. conditional (optional)
 ```
 if (elements.length > 2) { // if 3 or more are found
@@ -112,22 +114,27 @@ el.className = "basketball";
 
 ##### Update this section of the DOM notes next.
 
-The Document Object Model - DOM
+**The Document Object Model - DOM**
 The only purpose of the html is for the browser to ingest it  and turn it into the DOM, if you want to some nothing with it after then you can manipulate it via the DOM API. HTML is parsed into a DOM " a string to a tree" that string is rendered to the DOM so it displays a certain way. Every web browser has something called the DOM, where DOM is an acronym for Document Object Model. The DOM is an API, where API is an acronym for Application Programming Interface. Simply put, an API is a way for programs to interact with each-other.
-Write JavaScript against the DOM API
+
+> Write JavaScript against the DOM API
     * Includes event handlers for clicks, key events, submit events
     * Creates and appends DOM elements
     * Uses event delegation to capture events from dynamically added elements
     * Finds existing elements by id and className in order to make changes
     * Mutates properties on existing DOM elements such as style, classNames
 
- Target, create, and manipulate DOM Elements
+> Target, create, and manipulate DOM Elements
     * Creates and appends DOM elements
     * Finds existing elements by id and className in order to make changes
     * Mutates properties on existing DOM elements such as style, classNames
 
-DOM Elements | Node Tree
-How the DOM models the document: The DOM models (represents) the document as an object.Objects are nice because programs can interact with them easily. It would be hard if we had to interact with the document by having our programs read the HTML or use computer vision to interact with the browser window. This isn't just any object, it is a special data structure known as a tree. The data structure gets its name because it can be visually represented to look like a real world tree: a tree has a trunk, the trunk has branches, each branch can have more branches. The data structure tree has a root node (trunk), the root node has nodes (branches), a node (branch) can have other nodes (branches). The file system is a tree. The root directory / is the root node (trunk). It contains several other directories, each of these is a node (branch). Each of those directories contain other directories (nodes). 
+**DOM Elements | Node Tree**
+How the DOM models the document: 
+
+The DOM models (represents) the document as an object.Objects are nice because programs can interact with them easily. It would be hard if we had to interact with the document by having our programs read the HTML or use computer vision to interact with the browser window. This isn't just any object, it is a special data structure known as a tree. The data structure gets its name because it can be visually represented to look like a real world tree: a tree has a trunk, the trunk has branches, each branch can have more branches. The data structure tree has a root node (trunk), the root node has nodes (branches), a node (branch) can have other nodes (branches). The file system is a tree. The root directory / is the root node (trunk). It contains several other directories, each of these is a node (branch). Each of those directories contain other directories (nodes). 
+
+
 Just like a directory:
 * A node contained in another node is known as the child node.
 * A node that contains another node is known as the parent node.
@@ -140,8 +147,8 @@ How the HTML maps to the tree:
 5. The <div></div> node has a child node: <p></p>.
 
 
+**Selection/Traversal**
 
-Selection/Traversal
 querySelector(“ “) - only returns the first match.
 querySelectorAll(“ “) - returns the selected “nodelist”
 
