@@ -1,6 +1,6 @@
 #### Table of Contents 
 
-###### :large_blue_diamond: Web Markup & Layout/Styling [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | [Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations)
+###### :large_blue_diamond: Web Markup & Layout/Styling [HTML](https://github.com/bencasalino/Knowledge/wiki/html) |  [CSS](https://github.com/bencasalino/Knowledge/wiki/css) |  [SASS](https://github.com/bencasalino/Knowledge/wiki/sass) | [Flexbox](https://github.com/bencasalino/Knowledge/wiki/flexbox) | [Grid](https://github.com/bencasalino/Knowledge/wiki/grid) |  [Animations](https://github.com/bencasalino/Knowledge/wiki/animations) | (Media Queries)[https://github.com/bencasalino/Knowledge/wiki/Media-Queries]
 
 *** 
 
