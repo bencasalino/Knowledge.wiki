@@ -1,5 +1,7 @@
 #### Table of Contents 
 
+Note: still need to link lots of these pages to their respective .md files (for now use the table of contents folders) 
+
 ###### :large_blue_diamond: Web Markup & Layout/Styling 
 [HTML](https://github.com/bencasalino/Knowledge/wiki/html)
 
